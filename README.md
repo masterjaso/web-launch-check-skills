@@ -10,13 +10,17 @@ The skill covers 51 checks across 11 areas, including security, privacy, deploym
 - **Investigate one issue:** “Why isn’t the social preview showing the right image? Check only page metadata.”
 - **Understand a term:** “What’s the difference between a canonical URL and a redirect?”
 
+Each check gives you a plain definition, copy-ready wording to give an agent, the closest thing not to confuse it with, and the evidence needed to pass. The domain pages separate the original checklist from the added checks.
+
+For example, the [social preview check](web-launch-check/references/seo-meta.md#social-share-preview-image-open-graph) separates two questions: **Does the page deliver the right image URL?** and **Has the sharing platform actually shown that image?** If you only have a saved HTML file, report what its metadata says and leave the live preview unverified.
+
 Start with [the skill](web-launch-check/SKILL.md) or browse the [check index](web-launch-check/references/check-index.md).
 
 ## Install
 
 Clone this repository or choose **Code → Download ZIP**. Copy the `web-launch-check` folder into a skills directory your agent recognizes. Keep `SKILL.md` and `references/` together. Discovery and invocation vary by harness; follow its Agent Skills instructions.
 
-In Codex, copy the folder to `~/.codex/skills/web-launch-check` (Windows: `%USERPROFILE%\.codex\skills\web-launch-check`), then invoke `$web-launch-check`.
+In Codex, put the folder under `.agents/skills/` in one project, or under `~/.agents/skills/` for all projects (Windows: `%USERPROFILE%\.agents\skills\`). Then invoke `$web-launch-check`. See [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
 
 ## Attribution
 
