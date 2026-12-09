@@ -60,7 +60,7 @@ Labels identify fields; errors tell people what went wrong and how to fix it.
 
 Language, resizing/reflow, pointer target size and motion are distinct accessibility concerns.
 
-- **Say this to an agent:** “Sample page language, layout at zoom and reduced-motion behavior. Report each separately rather than calling the whole site accessible.”
+- **Say this to an agent:** “Sample page language, layout at zoom, pointer target sizes and reduced-motion behavior. Report each separately rather than calling the whole site accessible.”
 - **Distinguish:** A mobile viewport check alone does not cover enlarged text, language metadata or motion preferences. See [UX-1: Mobile Responsive Layout](ux-content.md#mobile-responsive-layout).
 - **Verify:** Check language metadata, zoom and 320 CSS-pixel reflow where applicable, target size/spacing exceptions and relevant reduced-motion behavior; record which subchecks were exercised.
 - **Pass:** Relevant subchecks meet the applicable WCAG criteria and project motion expectations; preserve exceptions such as inherently two-dimensional content.

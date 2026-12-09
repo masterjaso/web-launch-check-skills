@@ -10,7 +10,7 @@ Start with the route, device and concern. Separate the user-facing outcome from 
 
 Image optimization matches encoded bytes, dimensions and load priority to the rendered use.
 
-- **Say this to an agent:** “Check the images on this page at phone and desktop widths. Show actual transferred bytes and tell me which image controls the first large paint.”
+- **Say this to an agent:** “Check the images on this page at phone and desktop widths. Show actual transferred bytes and tell me which element determines Largest Contentful Paint.”
 - **Distinguish:** A large transfer can contribute to LCP; image size alone does not establish which element was slow or why. See [PRF-2: Page Load Speed Test](performance.md#page-load-speed-test).
 - **Verify:** Inspect responsive sources, dimensions, bytes and waterfalls on agreed devices. Check that eagerly loaded content is appropriate, especially the LCP image.
 - **Pass:** Images meet the project budget without visible quality or layout problems. Do not apply one universal byte target or lazy-load the main LCP image blindly.
