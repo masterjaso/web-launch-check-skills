@@ -31,6 +31,10 @@ For a review, record the authorized URL or checkout, environment, revision if kn
 | Mobile layout, broken links, error pages, calls to action and empty states | [UX and content](references/ux-content.md) · UX |
 | Analytics events, error reporting, uptime and alert delivery | [Monitoring and analytics](references/monitoring-analytics.md) · MON |
 
+## Turn a check into a useful prompt
+
+The references give a short definition, a **Say this to an agent** example, the closest distinction, and the evidence required to pass. Replace the examples’ page, release or flow with the real approved scope. For a narrow request, return only the requested findings and limits; do not pull in the full checklist.
+
 ## Distinguish similar requests
 
 - Security for launch is broader than a leaked-key check. For “did the AI expose a key?”, start at [SEC-1](references/security-secrets.md#exposed-api-keys-and-secrets-in-frontend-code), and use SEC-2 if the key is public by design. Check data access separately under DAT-2.
